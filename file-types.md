@@ -1,0 +1,1 @@
+in preferences, how can i specify file types in the right format? the package only seems to work with the default values. even if i replace the default values with exactly what it says in the greyed out text it doesn't work? am i missing something?
